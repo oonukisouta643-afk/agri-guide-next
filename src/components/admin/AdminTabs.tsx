@@ -17,8 +17,7 @@ import { AdminOverviewTab } from "@/components/admin/AdminOverviewTab";
 // 2026年10月26日（docs/INSTRUCTIONS_admin-overview.md 段階A）：
 // ・先頭に「全体像」タブを足し、最初に開くタブにした。
 // ・③需給ギャップの価値はタブの並びから外した（レポートは2026年10月16日に取り下げ。部品とデータのファイルは残す）。
-// ・各タブの頭に「目指す状態とのつながり」を一文で出す（connection）。④は中身（レポートの無償提供・有償化の交渉）と
-// 　案の一文が合わないため、⑥は「全体像」と重なるため、段階Aでは出さない。
+// ・各タブの頭に「目指す状態とのつながり」を一文で出す（connection）。④と⑥（「全体像」と重なる）は段階Aでは出さない。
 
 type AdminTab = {
   id: string;
