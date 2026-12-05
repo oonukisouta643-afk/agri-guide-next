@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${region.name}の新規就農 補助金・支援制度`,
     alternates: { canonical: `/subsidies/${region.key}` },
-    description: `${region.name}（福島県）で新規就農に使える、${region.name}の補助金・支援制度と窓口をまとめています。出典と確認日つき。国・県の制度は別のページにまとめています。個人が運営する非公式のまとめです。`,
+    description: `${region.name}（福島県）で新規就農を考える人向けに、${region.name}の補助金・支援制度と窓口をまとめています。出典と確認日つき。国・県の制度は別のページにまとめています。個人が運営する非公式のまとめです。`,
   };
 }
 
@@ -55,7 +55,7 @@ export default async function MunicipalitySubsidiesPage({ params }: Props) {
         </p>
         <h1 className="mt-2 text-ink">{region.name}の新規就農 補助金・支援制度</h1>
         <p className="mt-3 text-muted">
-          {region.name}（福島県）で農業を始めるときに使えそうな、{region.name}の補助金・支援制度と窓口です。国・県の制度（就農準備資金・経営開始資金など）とJAふくしま未来の支援は、
+          {region.name}（福島県）で農業を始めたい人向けに、{region.name}の補助金・支援制度と窓口をまとめています。対象になるかは、条件によって変わります。国・県の制度（就農準備資金・経営開始資金など）とJAふくしま未来の支援は、
           <Link href="/subsidies" className="font-bold text-green-700 hover:underline">
             一覧のページ
           </Link>
@@ -64,7 +64,7 @@ export default async function MunicipalitySubsidiesPage({ params }: Props) {
 
         <div className="mt-6">
           <WarningBox type="warn">
-            掲載内容は、公式の情報をもとにまとめたものです。調べた日・確かめ直した日は、下の出典の欄にあります。金額・要件は変更される場合があるため、申請前に必ず窓口へ直接ご確認ください。「要確認」表示のある項目は、公式サイト上で金額や詳細が確認できなかったものです。
+            掲載内容は、公式の情報をもとにまとめたものです。調べた日・確認した日は、下の出典の欄にあります。金額・要件は変更される場合があるため、申請前に必ず窓口へ直接ご確認ください。「要確認」表示のある項目は、公式サイト上で金額や詳細が確認できなかったものです。
           </WarningBox>
         </div>
 
@@ -75,7 +75,7 @@ export default async function MunicipalitySubsidiesPage({ params }: Props) {
         <div className="mt-10 rounded-lg bg-white p-5 shadow">
           <p className="font-bold text-ink">地域に知り合いがいない方へ</p>
           <p className="mt-2 text-sm leading-relaxed text-muted">
-            福島県北で農業を始めたいけれど、地域に知り合いや親せきがいない方の相談を、このサイトの運営者（個人）がうかがっています。公的な窓口ではありません。相談は無料です。
+            福島県北で農業を始めたいけれど、地域に知り合いや親せきがいない方の相談を、このサイトの運営者（個人）がうかがっています。公的な窓口ではありません。相談は無料です。市町村・団体・農家の方への紹介をお約束するものではありません。
           </p>
           <p className="mt-3 text-sm">
             <Link href="/soudan" className="font-bold text-green-700 hover:underline">
