@@ -117,16 +117,12 @@ function SurveyAccordion() {
   );
 }
 
+// 2026年12月5日：「2026年度 政策の追い風」（予算額と上限額）のカードを外した（トップの数字の帯と同じ理由）。
 const teaserCards = [
   {
     icon: "🎤",
     title: "現場に近い方に聞いた話",
     description: "果樹の現場に近い方に聞いた話を、確かめながら少しずつ反映しています",
-  },
-  {
-    icon: "🏛️",
-    title: "2026年度 政策の追い風",
-    description: "国の農業構造転換集中対策が494億円（前年度244億円の約2倍）・地域計画早期実現支援枠（国費上限600万円）",
   },
 ];
 
@@ -170,7 +166,7 @@ export function Field() {
         </div>
       </Reveal>
 
-      <div className="mx-auto mt-4 grid max-w-5xl grid-cols-1 gap-4 sm:grid-cols-2">
+      <div className="mx-auto mt-4 grid max-w-5xl grid-cols-1 gap-4">
         {teaserCards.map((card, i) => (
           <Reveal key={card.title} delayMs={i * 75}>
             <Card className="h-full">
