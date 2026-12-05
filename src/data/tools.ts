@@ -22,13 +22,6 @@ export const tools: Tool[] = [
     href: "/tools#calendar",
   },
   {
-    id: "quiz",
-    icon: "🎓",
-    title: "補助金クイズ",
-    description: "5問のクイズ形式で、就農支援の補助金制度を楽しく学べる。",
-    href: "/tools#quiz",
-  },
-  {
     id: "aptitude",
     icon: "🌱",
     title: "農業適性チェック",

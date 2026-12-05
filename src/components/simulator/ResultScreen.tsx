@@ -406,6 +406,10 @@ export function ResultScreen({ answers, onRestart, answeredHere }: ResultScreenP
       <Reveal>
         <Card>
           <h3 className="font-bold text-ink">就農ロードマップ</h3>
+          {/* 2026年12月5日：金額は「時点つきで残す」（大貫さんの判断）。時点は下の免責事項と同じ確認月。 */}
+          <p className="mt-1 text-xs text-muted">
+            金額は2026年10月に公式資料で確かめた時点のものです。年度で変わることがあるので、申し込む前に窓口で確かめてください。
+          </p>
           <div className="mt-4 space-y-4">
             {roadmap.map((step, i) => (
               <div key={i} className="flex gap-3">
