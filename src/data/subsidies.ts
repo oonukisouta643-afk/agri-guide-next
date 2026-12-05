@@ -486,3 +486,13 @@ export const subsidyRegions: SubsidyRegion[] = [
       "出典：就農支援ガイド（福島県北・相馬地区新規就農支援連絡会、JAふくしま未来発行）。JA公式サイトはロボット除外設定のため今回オンラインでの追加確認ができておらず、詳細は地区本部へ直接お問い合わせください。JAコネクトは2026年9月3日の合同相談会でJA側から掲載を依頼され、2026年9月5日にオンライン調査（JAコネクトアプリの公式ガイド・導入事例記事等）で機能・全国規模である点を確認済み。",
   },
 ];
+
+/** 市町村ごとのページ（/subsidies/[municipality]）を出す地域。県・JA は /subsidies の一覧だけに載せる。 */
+export const MUNICIPALITY_KEYS = [
+  "date",
+  "koori",
+  "kunimi",
+  "nihonmatsu",
+  "otama",
+  "motomiya",
+] as const satisfies readonly SubsidyRegionKey[];
