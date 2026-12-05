@@ -9,10 +9,10 @@ import { SubsidyTabs } from "@/components/subsidies/SubsidyTabs";
 // 就農支援制度を地域タブで切り替えて確認できるページ。
 
 export const metadata: Metadata = {
-  title: "福島県・県北6市町村の新規就農 補助金一覧",
+  title: "福島県北の新規就農 補助金・支援制度一覧（国・県＋6市町村）",
   alternates: { canonical: "/subsidies" },
   description:
-    "伊達市・桑折町・国見町・二本松市・大玉村・本宮市と、福島県・JAふくしま未来の新規就農の補助金・支援制度を、地域ごとにまとめた一覧です。出典と確認日を記載しています。個人が運営する非公式のまとめです。",
+    "福島県北（伊達市・桑折町・国見町・二本松市・大玉村・本宮市）で新規就農に使える補助金・支援制度の一覧です。国・県の制度（就農準備資金・経営開始資金など）と各市町村の独自制度、JAふくしま未来の支援を、出典と確認日つきでまとめています。個人が運営する非公式のまとめです。",
 };
 
 export default function SubsidiesPage() {
@@ -20,7 +20,7 @@ export default function SubsidiesPage() {
     <div className="px-5 py-14 sm:px-10 sm:py-[72px]">
       <SectionHeader
         eye="subsidy guide"
-        title="県北6市町村＋県の補助金・支援制度一覧"
+        title="県北6市町村＋国・県の新規就農 補助金・支援制度一覧"
         lead="新規就農・農業経営に関する補助金は、市町村ごとに制度も窓口も異なります。地域を選んで、使えそうな制度を確認してください。"
       />
 
