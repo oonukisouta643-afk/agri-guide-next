@@ -14,6 +14,7 @@
 
 import { memo, useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import type { CSSProperties } from "react";
+import Link from "next/link";
 import YearRing from "./YearRing";
 import { SEASONS, SEASON_SOURCE, TIME_LABELS, type Stage } from "@/data/farmSeasons";
 
@@ -817,12 +818,12 @@ export default function FarmDayHero({ secondsPerDay = DEFAULT_SECONDS_PER_DAY }:
           いま：{se.name}（{se.months}）の一日 — {se.theme}
         </p>
         <div style={S.ctaRow}>
-          <a href="/simulator" style={S.ctaPrimary}>
+          <Link href="/simulator" style={S.ctaPrimary}>
             就農シミュレーターを試す
-          </a>
-          <a href="/subsidies" style={S.ctaSecondary}>
+          </Link>
+          <Link href="/subsidies" style={S.ctaSecondary}>
             支援制度を見る
-          </a>
+          </Link>
         </div>
       </div>
 
