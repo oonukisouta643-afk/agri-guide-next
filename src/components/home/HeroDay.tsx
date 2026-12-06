@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/Button";
 import { HERO_DAY_LINES, HERO_SEASON_ORDER, HERO_SEASON_SOURCE_SHORT, SEASONS } from "@/data/farmSeasons";
 
 // トップのファーストビュー（見本：右側に、季節ごとの「農家の一日」を1行ずつ出す版）
-// 左は今の Hero（src/components/sections/Hero.tsx）と同じ文言。右（スマホではボタンの下）に、
+// 左は旧 Hero（src/components/sections/Hero.tsx。いまは使っていない）と同じ形。文言は2026年12月6日に「お金と道のり」の言い方に変えた。右（スマホではボタンの下）に、
 // 季節の見出し → その季節の一日を上から1行ずつ → 数秒止まる → 消えて次の季節（夏→秋→冬→春→初夏→夏…）。
 // 枠や白い背景は使わず、写真の上に白い文字で出す（右側に黒っぽいグラデーションと文字の影）。
 // 一時停止のボタンあり。動きを減らす設定のときは夏の一日を全部出して止める。タブが見えていない間は進めない。

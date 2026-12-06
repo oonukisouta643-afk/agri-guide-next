@@ -48,7 +48,7 @@ export function AptitudeTool() {
   return (
     <div>
       <p className="text-sm leading-relaxed text-muted">
-        5つの質問に答えてください。「農業に向いているか」より「農業という生き方がどのくらい自分に近いか」を確認するためのチェックです。
+        5つの質問に答えてください。「農業に向いているか」より「農業の暮らし方・働き方がどのくらい自分に近いか」を確認するためのチェックです。
       </p>
 
       {/* 進捗バー */}
@@ -67,7 +67,7 @@ export function AptitudeTool() {
           <p className={`font-serif text-[72px] font-black leading-none ${aptitudeScoreColorClass(scorePct)}`}>
             {scorePct}%
           </p>
-          <p className="mb-4 mt-1 text-sm text-muted">農業という生き方との親和性</p>
+          <p className="mb-4 mt-1 text-sm text-muted">農業の暮らし方・働き方との相性</p>
           {(() => {
             const result = aptitudeResultText(totalScore, maxScore);
             return (

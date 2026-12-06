@@ -17,7 +17,7 @@ import { siteConfig } from "@/data/site";
 //     メールアドレス・聞きたいことを、Google Apps Script 経由で運営者のスプレッドシートと Gmail に送る（lib/simulator/notify.ts）
 //     共有用URL（?sim=）は、開いたあと URL から消し、GA4 には ?sim= を外した URL を送る（2026年10月28日から）
 //   ・シミュレーター結果の「メールで相談する」は mailto で、本文に回答の一部が入る（lib/simulator/calculations.ts）
-//   ・一部の画像は images.unsplash.com から直接読み込む（components/sections/Hero.tsx、data/produce.ts）
+//   ・一部の画像は images.unsplash.com から直接読み込む（components/home/HeroDay.tsx、data/produce.ts）
 // 外部リンクは2026年10月28日に開けることを確かめた。
 
 export const metadata: Metadata = {
