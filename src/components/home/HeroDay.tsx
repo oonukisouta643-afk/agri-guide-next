@@ -86,11 +86,11 @@ export function HeroDay() {
       <div className="absolute inset-y-0 right-0 hidden w-1/2 bg-gradient-to-l from-black/55 to-transparent lg:block" aria-hidden="true" />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,360px)]">
-        {/* 左：今のトップと同じ文言 */}
+        {/* 左：2026年12月6日、本線の言い方の変更（大貫さんの決定）に合わせて文言を替えた */}
         <div className="mx-auto max-w-content text-center">
-          <h1 className="text-white">農業という生き方を、もっとリアルに。</h1>
+          <h1 className="text-white">農業を始める前に、お金と道のりを確かめる。</h1>
           <p className="mt-4 text-white/90">
-            農業に興味はある。でも、まだ踏み出せていない。そんなあなたへ——福島県北に住む移住経験者が「農家人生のリアル」を一緒に解き明かします。
+            福島県北で農業を始めるか、迷っている方へ。6市町村の補助金・支援制度（出典つき）と就農シミュレーターで、窓口に行く前に見通しを持てるようにしています。個人が運営する非公式のサイトです。
           </p>
           <div className="mt-8 flex flex-col items-center gap-3">
             <Button href="/simulator" size="md" className="w-full sm:w-auto">

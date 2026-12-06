@@ -32,11 +32,11 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.fukushima-agri-guide.jp"),
   title: {
-    default: "福島県北の就農・移住を、もっとリアルに｜県北ふくしまAgri-Guide",
+    default: "福島県北の就農、お金と道のりを先に確かめる｜県北ふくしまAgri-Guide",
     template: "%s｜県北ふくしまAgri-Guide",
   },
   description:
-    "県北6市町村（伊達市・桑折町・国見町・二本松市・大玉村・本宮市）で就農・移住を考える人向けに、補助金・支援制度の一覧、果樹の収益の試算、就農シミュレーター、地域とのつながりがない方の相談をまとめています。個人が運営する非公式のサイトです。",
+    "県北6市町村（伊達市・桑折町・国見町・二本松市・大玉村・本宮市）で就農・移住を考える人向けに、補助金・支援制度の一覧、果樹の収益の試算、就農シミュレーター、農業を始めるか迷っている方の相談をまとめています。窓口に行く前に、お金と道のりを確かめられるようにしています。個人が運営する非公式のサイトです。",
   openGraph: {
     type: "website",
     locale: "ja_JP",

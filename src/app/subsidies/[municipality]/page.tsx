@@ -73,9 +73,9 @@ export default async function MunicipalitySubsidiesPage({ params }: Props) {
         </div>
 
         <div className="mt-10 rounded-lg bg-white p-5 shadow">
-          <p className="font-bold text-ink">地域に知り合いがいない方へ</p>
+          <p className="font-bold text-ink">農業を始めるか迷っている方へ</p>
           <p className="mt-2 text-sm leading-relaxed text-muted">
-            福島県北で農業を始めたいけれど、地域に知り合いや親せきがいない方の相談を、このサイトの運営者（個人）がうかがっています。公的な窓口ではありません。相談は無料です。市町村・団体・農家の方への紹介をお約束するものではありません。
+            福島県北で農業を始めるか迷っている方の相談を、このサイトの運営者（個人）がうかがっています。公的な窓口ではありません。相談は無料で、地域に知り合いがいない方も歓迎です。市町村・団体・農家の方への紹介をお約束するものではありません。
           </p>
           <p className="mt-3 text-sm">
             <Link href="/soudan" className="font-bold text-green-700 hover:underline">

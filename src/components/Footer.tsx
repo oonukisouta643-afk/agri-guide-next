@@ -16,7 +16,7 @@ export function Footer() {
             🌿 {siteConfig.fullName}
           </p>
           <p className="mt-2 text-sm text-white/80">
-            農業という生き方を、もっとリアルに。福島県北地域への就農・移住を考える人の伴走サービスです。
+            福島県北で農業を始めるか迷っている方が、窓口に行く前に、お金と道のりを確かめるためのサイトです。個人が運営しています。
           </p>
         </div>
 
