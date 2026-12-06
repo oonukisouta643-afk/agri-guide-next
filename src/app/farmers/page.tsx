@@ -16,10 +16,10 @@ import { surveyForms } from "@/data/forms";
 // 掲載の了承をいただいた方の話から載せる（実名は本人の了承がある場合だけ）。
 
 export const metadata: Metadata = {
-  title: "農家さんの声",
+  title: "福島県北の就農者の声を集めています",
   alternates: { canonical: "/farmers" },
   description:
-    "福島県北で就農した農家さんの声を集めています。掲載の了承をいただいた方から順に紹介します。",
+    "福島県北（県北6市町村）で就農した農家さんの話を集めているページです。就農前の仕事や地域とのつながり方をうかがい、掲載の了承をいただいた方から紹介します。それまでは、県の就農サイト「ふくのう」の就農ロールモデルと、もも・なし・りんごの農業所得の試算をご案内しています。",
 };
 
 const form01 = surveyForms.find((f) => f.id === "FORM 01");
