@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { WarningBox } from "@/components/ui/WarningBox";
 import { SubsidyTabs } from "@/components/subsidies/SubsidyTabs";
+import { MUNICIPALITY_KEYS, subsidyRegions } from "@/data/subsidies";
 
 // / subsidies　補助金・支援制度一覧
 // 出典：旧サイト（Netlify版）agri-subsidies.html（2026年8月20日調査・作成）をNext.js版へ移植。
@@ -41,6 +43,27 @@ export default function SubsidiesPage() {
           </p>
         </WarningBox>
       </div>
+
+      {/* 2026年12月5日：市町村ごとのページへのリンク。タブの中身は検索エンジンに読まれにくいため、各市町村を1ページずつにした。 */}
+      <nav className="mx-auto mt-10 max-w-5xl" aria-label="市町村ごとの補助金・支援制度">
+        <p className="text-sm font-bold text-ink">市町村ごとのページ</p>
+        <ul className="mt-2 flex flex-wrap gap-2">
+          {MUNICIPALITY_KEYS.map((key) => {
+            const region = subsidyRegions.find((r) => r.key === key);
+            if (!region) return null;
+            return (
+              <li key={key}>
+                <Link
+                  href={`/subsidies/${key}`}
+                  className="inline-block rounded border border-green-200 bg-white px-3 py-2 text-sm font-bold text-ink hover:bg-green-50"
+                >
+                  {region.name}の補助金
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </nav>
 
       <div className="mx-auto mt-10 max-w-5xl">
         <SubsidyTabs />
