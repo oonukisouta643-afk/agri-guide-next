@@ -372,9 +372,9 @@ export function ResultScreen({ answers, onRestart, answeredHere }: ResultScreenP
       {/* ⑦.5 相談ページへの入口（2026年11月1日に追加。文言は /soudan とトップのカードにそろえた） */}
       <Reveal>
         <Card>
-          <h3 className="font-bold text-ink">地域に知り合いがいない方へ</h3>
+          <h3 className="font-bold text-ink">農業を始めるか迷っている方へ</h3>
           <p className="mt-2 text-sm leading-relaxed text-ink">
-            県北で農業を始めたいけれど、地域に知り合いがいない方の相談を受け付けています（無料）。紹介をお約束するものではありません。
+            この結果をもとに、お金のことや何から始めればいいかの相談を受け付けています（無料）。地域に知り合いがいない方も歓迎です。紹介をお約束するものではありません。
           </p>
           <div className="mt-4">
             <Link
