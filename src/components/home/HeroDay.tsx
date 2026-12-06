@@ -90,7 +90,7 @@ export function HeroDay() {
         <div className="mx-auto max-w-content text-center">
           <h1 className="text-white">農業を始める前に、お金と道のりを確かめる。</h1>
           <p className="mt-4 text-white/90">
-            福島県北で農業を始めるか、迷っている方へ。6市町村の補助金・支援制度（出典つき）と就農シミュレーターで、窓口に行く前に見通しを持てるようにしています。個人が運営する非公式のサイトです。
+            福島県北で農業を始めるか、迷っている方へ。6市町村の補助金・支援制度（出典つき）と、就農シミュレーター（仮データを含む目安）で、始める前にお金と道のりの目安を確かめられるようにしています。個人が運営する非公式のサイトです。
           </p>
           <div className="mt-8 flex flex-col items-center gap-3">
             <Button href="/simulator" size="md" className="w-full sm:w-auto">

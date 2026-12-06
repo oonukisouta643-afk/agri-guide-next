@@ -218,7 +218,7 @@ export function Field() {
               <div>
                 <p className="font-bold text-ink">農業を始めるか迷っている方の就農相談</p>
                 <p className="mt-1 text-sm text-muted">
-                  お金のことや何から始めればいいかなど、窓口に行く前の相談を受け付けています（無料）。地域に知り合いがいない方も歓迎です →
+                  お金のことや何から始めればいいかなど、迷っている方の相談を受け付けています（無料）。地域に知り合いがいない方も歓迎です →
                 </p>
               </div>
             </Card>
