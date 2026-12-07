@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 export default function ToolsPage() {
   return (
     <div className="px-5 py-14 sm:px-10 sm:py-[72px]">
-      <SectionHeader eye="tools" title="農業ツール集" lead="農業を始める前に、お金・道のり・向き不向きの目安を確かめられる、4つの無料ツールです。" />
+      <SectionHeader eye="tools" title="農業ツール集" lead="農業を始める前に、1年の仕事・お金・道のり・相性の目安を確かめられる、4つの無料ツールです。" />
       <div className="mx-auto mt-10 max-w-5xl">
         <ToolTabs />
       </div>
