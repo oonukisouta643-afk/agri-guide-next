@@ -47,7 +47,7 @@ export const surveyForms: SurveyForm[] = [
     id: "FORM 05",
     color: "red",
     target: "就農地域を探している方",
-    questionCount: 10,
+    questionCount: 11,
     duration: "3〜5分",
     url: "https://docs.google.com/forms/d/1JIZSyWLVMPvf3duzFax1zUKC69LSn6z_vhNaMdkueLY/viewform",
   },
