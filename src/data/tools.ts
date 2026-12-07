@@ -25,7 +25,7 @@ export const tools: Tool[] = [
     id: "aptitude",
     icon: "🌱",
     title: "農業適性チェック",
-    description: "5問の質問で、農業という生き方との相性をスコア表示。",
+    description: "5問の質問で、農業の暮らし方・働き方との相性の目安をスコア表示。",
     href: "/tools#aptitude",
   },
   {

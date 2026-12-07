@@ -43,7 +43,7 @@ export function aptitudeResultText(totalScore: number, maxScore: number): { titl
   const ratio = totalScore / maxScore;
   if (ratio >= 0.8) {
     return {
-      title: "相性◎：農業という生き方に前向きです",
+      title: "相性◎：農業の暮らし方・働き方に前向きです",
       description: "自然のリズムや変化を楽しめる素質がありそうです。まずは就農シミュレーターで具体的な条件を整理してみましょう。",
     };
   }
