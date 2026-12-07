@@ -14,8 +14,12 @@ import { join } from "node:path";
 // フォントファイルを読み込む方式にしたのは、サンドボックス環境でGoogle Fontsの
 // CDNに到達できない問題が本プロジェクトで繰り返し発生していたため、本番・開発を
 // 問わず安定して動作させる目的。runtimeもedgeではなくnodejsを指定し、fsで読み込む。
+//
+// 2026年12月、表示文言を変えたときに、Windows同梱のNoto Sans JP（NotoSansJP-VF.ttf）を
+// fonttoolsで太さ400・700に固定してからサブセットを作り直した。表示文言を変えるときは、
+// 新しい文字がサブセットに入っているか確かめ、なければ作り直すこと（入っていないと豆腐になる）。
 export const runtime = "nodejs";
-export const alt = "県北ふくしまAgri-Guide｜農家という生き方を、もっとリアルに。";
+export const alt = "県北ふくしまAgri-Guide｜農業を始める前に、お金と道のりを確かめる。";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -55,7 +59,7 @@ export default async function OpengraphImage() {
             textAlign: "center",
           }}
         >
-          農業という生き方を、もっとリアルに。
+          農業を始める前に、お金と道のりを確かめる。
         </div>
       </div>
     ),
