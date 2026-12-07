@@ -39,7 +39,7 @@ export const surveyForms: SurveyForm[] = [
     id: "FORM 04",
     color: "gold",
     target: "就農検討中の方",
-    questionCount: 12,
+    questionCount: 13,
     duration: "3〜5分",
     url: "https://docs.google.com/forms/d/11Nf3tqSnBHhFHke82s630ojAKi9aanW3uAxmWb9bDZA/viewform",
   },
