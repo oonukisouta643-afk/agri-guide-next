@@ -6,6 +6,7 @@
 // 段階Aの間は、相談の行と「お聞きしたいこと」の4つ目を出さない（指示書 段階Bの条件4）。
 // 「準備中」の項目にはパス（href）を持たせない。公開されたら href を足して「公開中」にする。
 
+// 2026年12月7日：相談の行は /admin に出さないと大貫さんが決めた（false のまま）。名前だけ /soudan に合わせた。
 export const SHOW_SOUDAN_ITEMS = false;
 
 export const overviewGoal = {
@@ -120,8 +121,8 @@ export const overviewResources: OverviewResource[] = [
     href: "/simulator",
   },
   {
-    goal: "地域とのつながりがない人が、最初に相談できる",
-    resource: "地域とのつながりがない方の就農相談",
+    goal: "農業を始めるか迷っている人が、相談できる（地域とのつながりがない方も歓迎）",
+    resource: "農業を始めるか迷っている方の就農相談",
     status: "公開中",
     href: "/soudan",
     soudan: true,
