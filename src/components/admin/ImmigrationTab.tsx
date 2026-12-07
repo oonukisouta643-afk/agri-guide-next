@@ -8,10 +8,11 @@ export function ImmigrationTab() {
       <Card>
         <h3 className="font-bold text-ink">{kpiImpactNote.headline}</h3>
         <p className="mt-2 text-sm text-ink">{kpiImpactNote.description}</p>
+        <p className="mt-3 text-sm text-muted">{kpiImpactNote.hypothesis}</p>
       </Card>
 
       <div>
-        <p className="mb-3 text-sm font-bold text-muted">ターゲット3層構造</p>
+        <p className="mb-3 text-sm font-bold text-muted">サイトを使う人の段階（想定）</p>
         <div className="space-y-3">
           {targetTiers.map((tier) => (
             <Card key={tier.level}>

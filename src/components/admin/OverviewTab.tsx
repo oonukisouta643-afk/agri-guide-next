@@ -39,7 +39,7 @@ export function OverviewTab() {
       </div>
 
       <div>
-        <p className="mb-3 text-sm font-bold text-muted">今後の展開</p>
+        <p className="mb-3 text-sm font-bold text-muted">いまの取組</p>
         <div className="space-y-3">
           {futureVision.map((f) => (
             <div key={f.phase} className="rounded border-l-4 border-green-700 bg-green-50 p-4">

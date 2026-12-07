@@ -40,7 +40,7 @@ export function CollaborationTab() {
       </div>
 
       <div>
-        <p className="mb-3 text-sm font-bold text-muted">就農フェアとの連携案</p>
+        <p className="mb-3 text-sm font-bold text-muted">連携のアイデア</p>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           {referralIdeas.map((idea) => (
             <Card key={idea.id}>

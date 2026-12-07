@@ -9,7 +9,8 @@ import { OverviewTab } from "@/components/admin/OverviewTab";
 import { EcosystemTab } from "@/components/admin/EcosystemTab";
 import { AdminOverviewTab } from "@/components/admin/AdminOverviewTab";
 
-// / admin　行政向け提案書：タブ切り替え式
+// / admin　行政・関係団体向けの説明資料：タブ切り替え式
+// 2026年12月7日：本線の言い方の変更に合わせ、①②のつながりとタブ名を直した（docs/REPORT_admin-wording_20261207.md）。
 // 出典：AgriGuide_Next移行_要件定義書v2.0 §2「/ admin」（①〜⑤）
 // ⑥は①〜⑤を踏まえた総括タブ（2026年8月17日追加・ユーザー依頼による）
 // ⑦は2026年9月3日の合同相談会・9月5日の意義性整理を踏まえた支援体制マップ（2026年9月5日追加）
@@ -33,13 +34,13 @@ const tabs: AdminTab[] = [
     id: "fukunou",
     label: "①ふくのうとの関係",
     Component: FukunouTab,
-    connection: "県の情報発信と、その手前の一歩が重ならず、つながるように",
+    connection: "県の情報発信と、役割が重ならず、別の役割を持つように",
   },
   {
     id: "immigration",
-    label: "②移住者獲得への貢献",
+    label: "②定着の課題と、使う人の段階",
     Component: ImmigrationTab,
-    connection: "地域とのつながりがない人が、福島を選びやすくなるように",
+    connection: "農業を始めるか迷っている人が、県北で始める場合のお金と道のりを確かめやすくなるように",
   },
   { id: "collaboration", label: "④行政連携シナリオ", Component: CollaborationTab },
   {
@@ -64,7 +65,7 @@ export function AdminTabs() {
 
   return (
     <div>
-      <div role="tablist" aria-label="行政向け提案書タブ" className="flex flex-wrap gap-2">
+      <div role="tablist" aria-label="説明資料のタブ" className="flex flex-wrap gap-2">
         {tabs.map((tab) => (
           <button
             key={tab.id}
