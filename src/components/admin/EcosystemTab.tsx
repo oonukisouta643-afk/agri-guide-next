@@ -16,12 +16,8 @@ export function EcosystemTab() {
             <Card key={role.org}>
               <p className="font-bold text-ink">{role.org}</p>
               <p className="mt-2 text-sm text-ink">
-                <span className="font-bold text-green-700">できていること：</span>
+                <span className="font-bold text-green-700">役割：</span>
                 {role.strength}
-              </p>
-              <p className="mt-1 text-sm text-muted">
-                <span className="font-bold text-gold">手薄なこと：</span>
-                {role.gap}
               </p>
             </Card>
           ))}
