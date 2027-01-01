@@ -24,7 +24,7 @@ http://localhost:3000 で確認できます。
 
 このプロジェクトはClaudeのクラウドサンドボックス環境で作成されたため、
 GitHub（oonukisouta643-afk）へのpushやVercel（fukushimaonukiチーム）への
-デプロイに必要な認証情報がありません。以下の手順は大貫さんご自身の
+デプロイに必要な認証情報がありません。以下の手順は運営者ご自身の
 PCで実行してください（「AgriGuide_プロジェクト追記版_2026年8月」F章の手順と同様）。
 
 1. GitHubに `agri-guide-next` という名前でリポジトリを作成
