@@ -60,7 +60,7 @@ export const questions: Question[] = [
     kind: "single",
     key: "age",
     title: "あなたは今、何歳ですか？",
-    subtitle: "年齢によって受け取れる補助金の種類と金額が変わります。",
+    subtitle: "年齢によって、対象になる可能性のある補助金の種類と金額が変わります。",
     options: [
       { value: "20s", label: "20代", icon: "🌱" },
       { value: "30s", label: "30代", icon: "🌿" },

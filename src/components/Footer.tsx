@@ -75,7 +75,7 @@ export function Footer() {
             プライバシーポリシー
           </Link>
           <span className="mx-2">/</span>
-          © {new Date().getFullYear()} 大貫想太 / {siteConfig.fullName}
+          © {new Date().getFullYear()} 県北ふくしまAgri-Guide 準備室
         </p>
       </div>
     </footer>
