@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 // /kata 以下：福島県59市町村の「型」の見本（要件定義書 docs/REQUIREMENTS_fukushima-kata_v0.2.md 第8章）。
-// 一般公開するかは未決（大貫さんが決める）。それまでは noindex・サイトマップ外・サイト内からリンクしない。
+// 一般公開するかは未決（運営者が決める）。それまでは noindex・サイトマップ外・サイト内からリンクしない。
 // サイトマップ（src/app/sitemap.ts）は手で並べる作りなので、/kata は入らない。
 
 export const metadata: Metadata = {
