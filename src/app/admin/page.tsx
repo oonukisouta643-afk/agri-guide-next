@@ -3,7 +3,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { AdminTabs } from "@/components/admin/AdminTabs";
 
 // / admin　行政・関係団体の方へ（説明資料）
-// 2026年12月7日：本線の言い方の変更（12月6日、大貫さんの決定）に合わせ、「提案書素材」から「説明資料」に改めた。
+// 2026年12月7日：本線の言い方の変更（12月6日、運営者の決定）に合わせ、「提案書素材」から「説明資料」に改めた。
 // 出典：AgriGuide_Next移行_要件定義書v2.0 §2「/ admin」
 // 内部・行政向けの資料のため、検索エンジンにはインデックスさせない（noindex）。
 

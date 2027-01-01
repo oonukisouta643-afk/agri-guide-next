@@ -1,7 +1,7 @@
 import type { SimulatorState } from "@/lib/simulator/types";
 import { questions } from "@/lib/simulator/questions";
 
-// シミュレーターの回答を運営者に知らせる（2026年11月3日、大貫さんの依頼で追加）
+// シミュレーターの回答を運営者に知らせる（2026年11月3日、運営者の依頼で追加）
 // 送り先は Google Apps Script のウェブアプリ（scripts/apps-script/simulator-notify.gs）。
 // Apps Script がスプレッドシートに1行書き、運営者の Gmail に通知する。
 // URL は Vercel の環境変数 NEXT_PUBLIC_SIMULATOR_NOTIFY_URL。未設定なら何も送らない（GA4 と同じ考え方）。

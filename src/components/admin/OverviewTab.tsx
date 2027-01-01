@@ -3,7 +3,7 @@ import { WarningBox } from "@/components/ui/WarningBox";
 import { serviceOverview, valueSummary, futureVision } from "@/data/admin/overview";
 
 // 2026年10月28日：画面の注意書きから、内部向けの依頼文（「Claudeが作成」「行政へ提示する前に確認を」）を外した（⑦と同じ扱い）。
-// 中身は Claude が作った案のままなので、行政に見せる前に大貫さんが確かめる（ハンドブック第6章）。
+// 中身は Claude が作った案のままなので、行政に見せる前に運営者が確かめる（ハンドブック第6章）。
 export function OverviewTab() {
   return (
     <div className="space-y-6">
