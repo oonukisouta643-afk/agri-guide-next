@@ -55,6 +55,8 @@ export type Region = {
   /** 注意点・向き不向き（トレードオフの説明） */
   tradeoff: string;
   link: string;
+  /** リンク文言。省略時は「詳細を確認する」。具体ページがない場合は弱める */
+  linkLabel?: string;
 };
 
 export const regions: Region[] = [
@@ -99,7 +101,7 @@ export const regions: Region[] = [
     description: "座学＋実習の訓練プログラムと、住宅取得支援を用意。",
     push: "農業ビジネス訓練所で座学＋実習。未経験でも体系的に学べる研修体制あり。",
     tradeoff: "ももの産出額は伊達市の方が大きい（令和5年。東北農政局 福島県拠点「MAFF NAVI ふくしま」）。",
-    link: "https://www.town.kunimi.fukushima.jp",
+    link: "https://www.town.kunimi.fukushima.jp/site/nogyo-kunren/20859.html",
   },
   {
     key: "nihonmatsu",
@@ -114,6 +116,7 @@ export const regions: Region[] = [
     push: "果樹以外も含めて、品目を広く考えたい人向け。",
     tradeoff: "桃の主産地ではないため、桃を希望する方には伊達市・桑折町・国見町などの方が適している。",
     link: "https://www.city.nihonmatsu.lg.jp/",
+    linkLabel: "公式サイトを見る",
   },
   {
     key: "otama",
@@ -127,7 +130,7 @@ export const regions: Region[] = [
     description: "地域おこし協力隊として就農をめざす道がある地域。",
     push: "地域おこし協力隊で就農を目指せる（募集の内容は村の公式サイトで確認）。",
     tradeoff: "果樹より野菜・米向きの地域。果樹希望の方には向かない場合あり。",
-    link: "https://www.vill.otama.fukushima.jp",
+    link: "https://www.vill.otama.fukushima.jp/oshirase/3247/",
   },
   {
     key: "motomiya",
@@ -142,5 +145,6 @@ export const regions: Region[] = [
     push: "米・野菜を考えている人向け。体験や移住の支援は、市の窓口で確かめてください。",
     tradeoff: "果樹の主産地ではない。米・野菜中心の農業が主流。",
     link: "https://www.city.motomiya.lg.jp",
+    linkLabel: "公式サイトを見る",
   },
 ];
