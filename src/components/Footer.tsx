@@ -67,6 +67,10 @@ export function Footer() {
         </div>
 
         <p className="text-xs text-white/60">
+          サイト内の一部の写真は Unsplash（フリー素材）を利用しています。
+        </p>
+
+        <p className="text-xs text-white/60">
           <Link href="/privacy" className="hover:underline">
             プライバシーポリシー
           </Link>

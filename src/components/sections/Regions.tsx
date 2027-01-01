@@ -16,7 +16,7 @@ export function Regions() {
   return (
     <section id="chiiki" className="bg-green-50 px-5 py-14 sm:px-10 sm:py-[72px]">
       <Reveal>
-        <SectionHeader title="連携している地域" />
+        <SectionHeader title="掲載している地域" />
       </Reveal>
 
       <div className="mx-auto mt-10 flex max-w-5xl flex-col gap-4">
