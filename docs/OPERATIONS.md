@@ -87,3 +87,14 @@ Claude Code では、`.claude/settings.json` の許可ルールと `.claude/hook
 - タスクを作るときの指示文には、この表の「やってはいけないこと」を必ず入れる。
 - タスクを起こしたきっかけ（決まった時刻・PR）は、実行中の操作の承認の代わりにはならない。大事な操作は、実行の結果を運営者が見てから行う。
 - 検算（レビュー）は `.claude/agents/reviewer.md` のチェックリストで行う。
+
+## `/admin`・`/dashboard` の Basic 認証
+
+`/admin` と `/dashboard` は `src/middleware.ts` の Basic 認証で保護しています（対象は `/admin/:path*` と `/dashboard/:path*`）。
+
+- ユーザー名とパスワードは環境変数 `ADMIN_USER` / `ADMIN_PASSWORD` から読みます。コードやリポジトリには書きません。
+- 環境変数が未設定の場合、本番でも認証を通さず 401 を返します（fail closed）。設定し忘れると運営者自身も入れなくなりますが、素通しにはなりません。
+- 設定手順（Vercel）：プロジェクト `agri-guide-next` → Settings → Environment Variables で、`ADMIN_USER` と `ADMIN_PASSWORD` を Production（必要に応じて Preview も）に登録し、再デプロイします。値は運営者本人が決めて入力します。
+- ローカル開発では `.env.local` に同じ名前で設定します（コミットしない）。
+- パスワードを変更するときは、Vercel の環境変数を更新して再デプロイします。
+
