@@ -132,8 +132,7 @@ export function ResultScreen({ answers, onRestart, answeredHere }: ResultScreenP
         <WarningBox type="warn">
           <p className="font-bold">⚠️ 仮データを含みます（農家さんへの聞き取りがそろったら更新します）</p>
           <p className="mt-1">
-            品目別の初期費用・年収は全国平均値ベースの試算です。福島県北地域の実データはFORM
-            03集計後に更新します。
+            農機・設備の初期費用は出典未確認の仮データです。農地賃借料は伊達市の公表値を例として示しています（下の表の注記参照）。福島県北地域の実データは聞き取りがそろったら更新します。
           </p>
         </WarningBox>
       </Reveal>
@@ -161,13 +160,13 @@ export function ResultScreen({ answers, onRestart, answeredHere }: ResultScreenP
             <p className="mt-1 text-xs text-muted">{funding.maxSubsidyNote}</p>
           </Card>
           <Card className="text-center">
-            <p className="text-xs text-muted">就農までの目安（研修含む概算）</p>
+            <p className="text-xs text-muted">あなたが選んだ就農の希望時期（推定ではありません）</p>
             <p className="mt-1 font-serif text-xl font-bold text-green-700">
               {funding.durationEstimateText}
             </p>
           </Card>
           <Card className="text-center">
-            <p className="text-xs text-muted">農機・設備の初期費用（仮データ）</p>
+            <p className="text-xs text-muted">農機・設備の初期費用（出典未確認の仮データ）</p>
             <p className="mt-1 font-serif text-xl font-bold text-green-700">
               {funding.initialCostEstimateText}
             </p>
@@ -217,16 +216,16 @@ export function ResultScreen({ answers, onRestart, answeredHere }: ResultScreenP
         <Card>
           <h3 className="font-bold text-ink">農地・初期費用の目安</h3>
           <p className="mt-2 text-xs text-muted">
-            ※ 全国平均値ベースの仮データです。
+            ※ 農地賃借料は、伊達市農業委員会「賃借料情報」（令和7年に締結された賃貸借、畑の平均9,400円/10a・年、最高18,000円・最低3,400円）を例として示したものです（2027年1月1日に確認：https://www.city.fukushima-date.lg.jp/uploaded/attachment/76076.pdf）。他の市町村・園地の条件で変わります。農機・設備の初期費用50〜300万円は出典未確認の仮データで、根拠になる統計は確認できていません。
           </p>
           <table className="mt-3 w-full text-sm">
             <tbody>
               <tr className="border-b border-green-200">
-                <td className="py-2 text-muted">農地賃借料</td>
-                <td className="py-2 text-right font-mono font-bold text-ink">1〜3万円/反・年</td>
+                <td className="py-2 text-muted">農地賃借料（伊達市・畑の平均の例）</td>
+                <td className="py-2 text-right font-mono font-bold text-ink">約1万円/反・年</td>
               </tr>
               <tr className="border-b border-green-200 bg-green-50/40">
-                <td className="py-2 text-muted">農機・設備（初期）</td>
+                <td className="py-2 text-muted">農機・設備（初期・出典未確認の仮データ）</td>
                 <td className="py-2 text-right font-mono font-bold text-ink">50〜300万円</td>
               </tr>
             </tbody>
@@ -408,7 +407,7 @@ export function ResultScreen({ answers, onRestart, answeredHere }: ResultScreenP
           <h3 className="font-bold text-ink">就農ロードマップ</h3>
           {/* 2026年12月5日：金額は「時点つきで残す」（運営者の判断）。時点は下の免責事項と同じ確認月。 */}
           <p className="mt-1 text-xs text-muted">
-            金額は2026年10月に公式資料で確かめた時点のものです。年度で変わることがあるので、申し込む前に窓口で確かめてください。
+            金額は公式資料で確かめた時点のものです（制度ごとに確認日が異なり、一部は2027年1月1日に確認しています）。年度で変わることがあるので、申し込む前に窓口で確かめてください。
           </p>
           <div className="mt-4 space-y-4">
             {roadmap.map((step, i) => (
@@ -505,7 +504,7 @@ export function ResultScreen({ answers, onRestart, answeredHere }: ResultScreenP
       {/* 免責事項（旧版.disc、388行目の移植） */}
       <Reveal>
         <p className="rounded bg-black/[.03] p-3 text-[11px] leading-relaxed text-muted">
-          ※ 本シミュレーションは概算です（補助金の金額は2026年10月に公式資料で確認）。補助金の受給には各制度の要件を満たす必要があります。実際の金額・条件は申請時に各窓口にご確認ください。
+          ※ 本シミュレーションは概算です（補助金の金額は公式資料で確認した時点のもので、一部は2027年1月1日に確認）。補助金の受給には各制度の要件を満たす必要があります。実際の金額・条件は申請時に各窓口にご確認ください。
         </p>
       </Reveal>
     </div>

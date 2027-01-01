@@ -94,7 +94,7 @@ export function HeroDay() {
           </p>
           <div className="mt-8 flex flex-col items-center gap-3">
             <Button href="/simulator" size="md" className="w-full sm:w-auto">
-              🌿 就農シミュレーターを試す（無料・3分）
+              🌿 就農シミュレーターを試す（無料・3分ほど）
             </Button>
             <Button href="/tools" variant="ghost" size="sm" className="text-white hover:bg-white/10">
               まず農業カレンダーで1年を見てみる

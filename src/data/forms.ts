@@ -1,4 +1,5 @@
 // アンケートURL（ハードコード）
+// questionCount・duration は運営者の目安で、実測・フォーム実物との照合は未確認（2027年1月1日の出典監査）。
 // 出典：AgriGuide_Next移行_要件定義書v2.0 §9
 
 export type SurveyForm = {
