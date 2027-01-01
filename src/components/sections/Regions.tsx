@@ -59,7 +59,7 @@ export function Regions() {
       </div>
 
       <p className="mx-auto mt-6 max-w-5xl text-center text-xs text-muted">
-        2026年7月26日就農フェアにて各行政担当者より掲載許可をいただいた情報です。
+        各地域の紹介は、2026年7月26日の就農フェアで行政担当者から掲載の許可をいただいた情報をもとにしています。リンク先は各自治体の公式ページです。制度の内容は変更される場合があるため、申請前に窓口へご確認ください。
       </p>
 
       <p className="mx-auto mt-4 max-w-5xl text-center">

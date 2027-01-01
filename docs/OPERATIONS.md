@@ -66,7 +66,7 @@ Claude Code では、`.claude/settings.json` の許可ルールと `.claude/hook
 ## データの置き場所と更新の手順
 
 - 補助金：`src/data/subsidies.ts`（地域キーごと）。表示は `src/components/subsidies/`。
-- 地域：`src/data/regions.ts`（トップの「連携している地域」とシミュレーター）。
+- 地域：`src/data/regions.ts`（トップの「掲載している地域」とシミュレーター）。
 - `/admin` の各タブ：`src/data/admin/`。
 - ツールの数値：`src/data/tools/`（多くは仮データ）。
 - 農家プロフィール：`src/data/farmers.ts`（仮データ）。

@@ -87,7 +87,7 @@ export default function FarmersPage() {
         </Reveal>
         <Reveal delayMs={150}>
           <WarningBox type="warn" className="mt-4">
-            ⚠️ 仮データです。実際のスケジュールは農家さん・品目・時期によって大きく異なります。農家ヒアリング完了後に更新します。
+            ⚠️ ここに示す1日の流れは例です（未確認の内容を含みます）。実際のスケジュールは農家さん・品目・時期によって大きく異なります。
           </WarningBox>
         </Reveal>
       </div>
