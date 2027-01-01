@@ -35,6 +35,7 @@ export type ProduceItem = {
   name: string;
   description: string;
   season: string;
+  seasonSource: string;
   photoUrl: string;
   photoCredit: string;
 };
@@ -47,6 +48,7 @@ export const produceItems: ProduceItem[] = [
     description:
       "盆地の寒暖差が育む糖度の高さが特徴。夏から秋にかけて、いろいろな品種が出回る。",
     season: "旬：7〜8月",
+    seasonSource: "出典：JAふくしま未来「福島の桃」（2027年1月1日確認）",
     photoUrl:
       "https://images.unsplash.com/photo-1438274754346-45322cac87e4?auto=format&fit=crop&w=600&q=75",
     photoCredit: "Unsplash",
@@ -56,7 +58,8 @@ export const produceItems: ProduceItem[] = [
     emoji: "🍎",
     name: "りんご",
     description: "桃の収穫が終わる秋から収入になる品目。複数品目経営の安定化に欠かせない存在。",
-    season: "旬：10〜12月",
+    season: "出回る時期：10月ごろから（品種により異なる）",
+    seasonSource: "出典：JAふくしま未来「りんごの旬はいつ？」（2024年11月15日、2027年1月1日確認）",
     photoUrl:
       "https://images.unsplash.com/photo-1572166365087-96ac83103260?auto=format&fit=crop&w=600&q=75",
     photoCredit: "Unsplash",
@@ -66,7 +69,8 @@ export const produceItems: ProduceItem[] = [
     emoji: "🍊",
     name: "あんぽ柿",
     description: "半乾燥の独特製法で作る福島の伝統食品。とろけるような食感と濃厚な甘さ。",
-    season: "旬：11〜2月",
+    season: "出荷：12月上旬〜2月中旬",
+    seasonSource: "出典：福島県「ふくしまの園芸人」あんぽ柿（2027年1月1日確認）",
     photoUrl:
       "https://images.unsplash.com/photo-1762980623131-e58cae8cf401?auto=format&fit=crop&w=600&q=75",
     photoCredit: "Unsplash",
@@ -77,7 +81,8 @@ export const produceItems: ProduceItem[] = [
     name: "きゅうり",
     description:
       "県北には夏秋きゅうりの産地がある。果樹より早く収入になりやすく、新規就農のスタートにも。",
-    season: "旬：6〜9月",
+    season: "収穫・出荷の中心：7〜9月",
+    seasonSource: "出典：福島県「ふくしまの園芸人」きゅうり（2027年1月1日確認）",
     photoUrl: "/images/produce/kyuri.jpg",
     photoCredit: "提供写真",
   },
@@ -87,6 +92,7 @@ export const produceItems: ProduceItem[] = [
     name: "米",
     description: "阿武隈川の清流と盆地の寒暖差が育む良質米。冬は農閑期になるため他品目との組み合わせがしやすい。",
     season: "旬：9〜10月",
+    seasonSource: "出典未確認（確認でき次第、出典と確認日を添えます）",
     photoUrl:
       "https://images.unsplash.com/photo-1759646850616-8bc3e6567ea5?auto=format&fit=crop&w=600&q=75",
     photoCredit: "Unsplash",

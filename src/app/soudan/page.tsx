@@ -104,6 +104,9 @@ export default function SoudanPage() {
             </ol>
             <div className="mt-5 text-center">
               <SoudanFormButton href={FORM06_SOUDAN_URL} />
+              <p className="mt-2 text-xs leading-relaxed text-muted">
+                フォームの題名は旧名「地域とのつながりがない方の就農相談」のままですが、このページの相談フォームです。題名は順次合わせていきます。
+              </p>
             </div>
           </Card>
         )}

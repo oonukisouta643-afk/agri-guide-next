@@ -49,6 +49,7 @@ export function ProduceShowcase() {
                 <span className="mt-2 inline-block rounded-sm bg-green-50 px-2 py-0.5 text-xs text-green-700">
                   {item.season}
                 </span>
+                <p className="mt-1 text-[11px] leading-relaxed text-muted">{item.seasonSource}</p>
               </div>
             </div>
           ))}
