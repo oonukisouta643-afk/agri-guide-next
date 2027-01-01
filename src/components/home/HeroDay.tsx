@@ -86,7 +86,7 @@ export function HeroDay() {
       <div className="absolute inset-y-0 right-0 hidden w-1/2 bg-gradient-to-l from-black/55 to-transparent lg:block" aria-hidden="true" />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,360px)]">
-        {/* 左：2026年12月6日、本線の言い方の変更（大貫さんの決定）に合わせて文言を替えた */}
+        {/* 左：2026年12月6日、本線の言い方の変更（運営者の決定）に合わせて文言を替えた */}
         <div className="mx-auto max-w-content text-center">
           <h1 className="text-white">農業を始める前に、お金と道のりを確かめる。</h1>
           <p className="mt-4 text-white/90">
