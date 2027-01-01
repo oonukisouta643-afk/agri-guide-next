@@ -38,6 +38,11 @@ export function SimulatorApp() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // 質問が切り替わるたびに先頭へ戻す（前の質問のスクロール位置のまま次が始まらないように）
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
+  }, [machine.step]);
+
   function handleRestart() {
     dispatch({ type: "RESET" });
     setFromShare(false);

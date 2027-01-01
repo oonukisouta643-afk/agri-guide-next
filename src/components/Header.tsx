@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/Button";
 // 出典：AgriGuide_Next移行_要件定義書v2.0 §4
 // - モバイル：ロゴ＋ハンバーガーのみ。タップでドロワー展開
 // - タブレット以上：横並びナビ＋右端CTA
-// - スクロール時：背景white・shadow追加（backdrop-blur）
+// - スクロール時：背景white（不透明）・shadow追加。本文が透けて読みにくくならないよう半透明にしない
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -26,7 +26,7 @@ export function Header() {
     <header
       className={`sticky top-0 z-50 transition-all duration-200 ${
         isScrolled
-          ? "bg-white/90 backdrop-blur shadow"
+          ? "bg-white shadow"
           : "bg-transparent"
       }`}
     >
