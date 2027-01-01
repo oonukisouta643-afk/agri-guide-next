@@ -91,8 +91,8 @@ export const produceItems: ProduceItem[] = [
     emoji: "🌾",
     name: "米",
     description: "阿武隈川の清流と盆地の寒暖差が育む良質米。冬は農閑期になるため他品目との組み合わせがしやすい。",
-    season: "旬：9〜10月",
-    seasonSource: "出典未確認（確認でき次第、出典と確認日を添えます）",
+    season: "収穫時期：9月下旬〜10月ごろ（年により異なる）",
+    seasonSource: "出典：福島県「主要な農作物の生育情報」令和8年度第7号（県内刈取始期は平年9月22日、2027年1月1日確認）",
     photoUrl:
       "https://images.unsplash.com/photo-1759646850616-8bc3e6567ea5?auto=format&fit=crop&w=600&q=75",
     photoCredit: "Unsplash",
