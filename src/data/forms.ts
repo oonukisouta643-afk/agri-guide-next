@@ -55,7 +55,7 @@ export const surveyForms: SurveyForm[] = [
 
 // FORM 06：就農相談（/soudan）。2026年12月6日に画面の名前を「農業を始めるか迷っている方の就農相談」に変更（フォーム側の題名は大貫さんが変える）
 // 出典：docs/INSTRUCTIONS_soudan-page.md（2026年10月25日）。フォームは大貫さんが作る。
-// 2026年10月30日：段階B（受付中）。返信はメールで3日以内、運営者のGmailから。東京に戻ったあとも受け付けを続ける（大貫さんの決定）。
+// 2026年10月30日：段階B（受付中）。返信はメールで1週間以内（2027年1月1日に3日から変更）、運営者のGmailから。東京に戻ったあとも受け付けを続ける（大貫さんの決定）。
 // URL が空なら、status が "open" でも「準備中」として扱う。
 export type SoudanStatus = "preparing" | "open" | "closed";
 export const FORM06_SOUDAN_STATUS: SoudanStatus = "open";
