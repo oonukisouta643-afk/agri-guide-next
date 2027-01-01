@@ -51,7 +51,7 @@ export function Regions() {
                   })
                 }
               >
-                詳細を確認する →
+                {region.linkLabel ?? "詳細を確認する"} →
               </ExternalLink>
             </div>
           </Reveal>
