@@ -6,7 +6,7 @@
 // 段階Aの間は、相談の行と「お聞きしたいこと」の4つ目を出さない（指示書 段階Bの条件4）。
 // 「準備中」の項目にはパス（href）を持たせない。公開されたら href を足して「公開中」にする。
 
-// 2026年12月7日：相談の行は /admin に出さないと大貫さんが決めた（false のまま）。名前だけ /soudan に合わせた。
+// 2026年12月7日：相談の行は /admin に出さないと運営者が決めた（false のまま）。名前だけ /soudan に合わせた。
 export const SHOW_SOUDAN_ITEMS = false;
 
 export const overviewGoal = {
